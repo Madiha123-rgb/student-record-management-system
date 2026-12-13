@@ -1,0 +1,37 @@
+[
+    {
+        "roll_number": 101,
+        "name": "Madiha",
+        "age": 20,
+        "course": "CSE",
+        "marks": 90
+    },
+    {
+        "roll_number": 102,
+        "name": "Rahul",
+        "age": 21,
+        "course": "ECE",
+        "marks": 85
+    },
+    {
+        "roll_number": 103,
+        "name": "Sara",
+        "age": 20,
+        "course": "IT",
+        "marks": 88
+    },
+    {
+        "roll_number": 104,
+        "name": "Arjun",
+        "age": 22,
+        "course": "CSE",
+        "marks": 92
+    },
+    {
+        "roll_number": "106",
+        "name": "Tina",
+        "age": "20",
+        "course": "CSE",
+        "marks": "90"
+    }
+]
