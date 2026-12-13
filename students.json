@@ -27,11 +27,4 @@
         "course": "CSE",
         "marks": 92
     },
-    {
-        "roll_number": "106",
-        "name": "Tina",
-        "age": "20",
-        "course": "CSE",
-        "marks": "90"
-    }
 ]
